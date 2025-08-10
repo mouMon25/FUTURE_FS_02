@@ -1,5 +1,5 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 
 import Navbar from "./Components/Navbar/Navbar";
 import Footer from "./Components/Footer/Footer";
@@ -13,8 +13,9 @@ import women_banner from "./Components/Assets/banner_women.jpg";
 import men_banner from "./Components/Assets/banner_mens.jpg";
 import kid_banner from "./Components/Assets/banner_kids.jpg";
 
-export const backend_url = 'http://localhost:4000';
+export const backend_url = 'https://tribaloobackend.onrender.com';
 export const currency = '₹';
+
 
 function App() {
   return (
